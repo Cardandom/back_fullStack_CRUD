@@ -1,5 +1,5 @@
 export default {
   testEnvironmen: "node",
-  roots: ["<rootDir/tests>"],
+  roots: ["<rootDir>/tests"],
   transform: {}
 };
